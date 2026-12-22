@@ -239,3 +239,34 @@
     color: var(--global-hover-color);
   }
 }
+
+// Phones: solid background, so page content does not show through the open menu
+@media (max-width: 575.98px) {
+  .navbar {
+    opacity: 1;
+  }
+}
+
+// Narrow screens: show only the search icon. The shortcut text is written by
+// shortcut-key.js, so it is hidden by size rather than removed from the markup.
+@media (max-width: 767.98px) {
+  #search-toggle .nav-link {
+    font-size: 0;
+
+    i {
+      font-size: 1rem;
+    }
+  }
+}
+
+// Keep the shortcut and the icon on one line at every width
+#search-toggle .nav-link {
+  white-space: nowrap;
+}
+
+// Tablets: line the lone search icon up with the menu text, as #light-toggle does
+@media (min-width: 576px) and (max-width: 767.98px) {
+  #search-toggle {
+    transform: translateY(4px);
+  }
+}

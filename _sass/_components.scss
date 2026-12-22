@@ -113,6 +113,36 @@ ul.task-list input[type="checkbox"] {
   }
 }
 
+// Phones: small portrait with the address beside it, instead of a full-width one
+@media (max-width: 575.98px) {
+  .profile {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    margin-bottom: 1rem;
+
+    &.float-right,
+    &.float-left {
+      margin-left: 0;
+      margin-right: 0;
+    }
+
+    figure {
+      flex: 0 0 9rem;
+      margin: 0;
+    }
+
+    .more-info {
+      min-width: 0;
+      font-size: 0.875rem;
+
+      p {
+        display: block;
+      }
+    }
+  }
+}
+
 // CV
 
 .cv {

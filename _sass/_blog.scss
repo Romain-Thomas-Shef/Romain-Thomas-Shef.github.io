@@ -202,3 +202,16 @@
     }
   }
 }
+
+// Phones: tighter tag list, without separators left dangling at line ends
+@media (max-width: 575.98px) {
+  .tag-category-list {
+    ul li {
+      padding: 0.25rem 0.5rem;
+    }
+
+    ul > p {
+      display: none;
+    }
+  }
+}
