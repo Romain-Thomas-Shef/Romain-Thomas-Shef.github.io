@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-[RSECon26](https://rsecon26.society-rse.org/) is coming to Sheffield in less than two weeks!
+[RSECon26](https://rsecon26.society-rse.org/) took place in Sheffield in September 2026!

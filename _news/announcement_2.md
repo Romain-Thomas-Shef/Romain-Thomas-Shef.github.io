@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-Congratulation to P. Richmond, R. Chisholm and P. Heywood for being awarded a [RSMF grant (round 2)](https://www.software.ac.uk/news/announcing-19-projects-funded-through-research-software-maintenance-fund-round-2) for FLAMES GPU! 
+Congratulations to P. Richmond, R. Chisholm and P. Heywood for being awarded a [RSMF grant (round 2)](https://www.software.ac.uk/news/announcing-19-projects-funded-through-research-software-maintenance-fund-round-2) for FLAMES GPU! 

@@ -22,9 +22,9 @@ You can find a bit more details in the poster below, that was presented at the E
 
 
 
-The documentation is public and hosted on [GitHub](https://astrom-tom.github.io/SPARTAN/build/html/index.html). SPARTAN has been published in Astronomy and Computing {% cite Thomas_2021ac %}}
+The documentation is public and hosted on [GitHub](https://astrom-tom.github.io/SPARTAN/build/html/index.html). SPARTAN has been published in Astronomy and Computing {% cite Thomas_2021ac %}.
 
-To test SPARTAN and its accuracy I made a software that creates galaxy simulations. The idea is to take the theoretical modesl and creates fake observation with them. Thois code is called SEDOBS. The user can create various mock observation spanning a large range of parameters. It also simulated pre-defined instruments that exists in real life so it is easy to look at various combination of observations.  
+To test SPARTAN and its accuracy I made a software that creates galaxy simulations. The idea is to take the theoretical models and create fake observations with them. This code is called SEDOBS. The user can create various mock observation spanning a large range of parameters. It also simulated pre-defined instruments that exist in real life so it is easy to look at various combination of observations.  
 
 <center>
 <figure class="center">
