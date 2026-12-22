@@ -33,3 +33,16 @@ footer.sticky-bottom {
     text-align: center;
   }
 }
+
+// Phones: put the footer at the end of the page instead of always on screen
+@media (max-width: 575.98px) {
+  body.fixed-top-nav:not(.sticky-bottom-footer) {
+    position: relative;
+    min-height: 100vh;
+    padding-bottom: 6rem;
+  }
+
+  footer.fixed-bottom {
+    position: absolute;
+  }
+}
