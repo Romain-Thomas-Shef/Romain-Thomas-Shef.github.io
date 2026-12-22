@@ -312,3 +312,29 @@ ul.task-list input[type="checkbox"] {
 .d2h-diff-table {
   position: relative;
 }
+
+// Phones and small tablets: the software cards are in a single column here, so
+// show a small logo beside the text instead of a full-width one above it
+@media (max-width: 767.98px) {
+  .projects .card {
+    flex-direction: row;
+    align-items: center;
+
+    > figure {
+      flex: 0 0 7rem;
+      margin: 0;
+      padding: 0.5rem;
+    }
+
+    .card-img-top {
+      display: block;
+      width: 100%;
+      height: auto;
+      border-radius: 0.25rem;
+    }
+
+    .card-body {
+      min-width: 0;
+    }
+  }
+}
