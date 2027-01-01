@@ -67,6 +67,14 @@ nav_order: 6
       font-weight: 600;
       font-size: 0.9rem;
     }
+    .contact-info a,
+    .details a,
+    .details a strong {
+      color: var(--global-theme-color);
+    }
+    .details a:hover {
+      text-decoration: underline;
+    }
     ul.simple-list {
       list-style-type: disc;
       margin: 5px 0 0 20px;
@@ -341,6 +349,14 @@ nav_order: 6
 
   <section>
     <h2>Other professional Activities</h2>
+    <div class="timeline-item">
+      <div class="date">2026 – present</div>
+      <div class="details"><a href="https://observaitory.org/" target="_blank"><strong>The observAItory</strong></a> – Daily statistics on what AI-assisted research platforms publish, from mathematics to astronomy</div>
+    </div>
+    <div class="timeline-item">
+      <div class="date">2026 – present</div>
+      <div class="details"><a href="https://askully.org/" target="_blank"><strong>Askully</strong></a> – Collaboration platform for AI-assisted research results</div>
+    </div>
     <div class="timeline-item">
       <div class="date">2025 – present</div>
       <div class="details">Associate editor, Journal of Open Source Software, Section Astronomy and Astrophysics</div>
