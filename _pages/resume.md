@@ -343,7 +343,7 @@ nav_order: 6
     <h2>Other professional Activities</h2>
     <div class="timeline-item">
       <div class="date">2026 – present</div>
-      <div class="details"><a href="https://askully.org/" target="_blank"><strong>Askully</strong></a> – Platform where people who used AI to reach a research result can find trained scientists to check it and start a collaboration</div>
+      <div class="details"><a href="https://askully.org/" target="_blank"><strong>Askully</strong></a> – Collaboration platform for AI-assisted research results</div>
     </div>
     <div class="timeline-item">
       <div class="date">2026 – present</div>
