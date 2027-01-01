@@ -192,7 +192,7 @@ nav_order: 6
       <div class="details"><a href="https://romain-thomas-shef.github.io/STON/index.html" target="_blank"><strong>STON</strong></a> – Software for petrographic visualisatioN, <a href="https://joss.theoj.org/papers/10.21105/joss.08144" target="_blank">JOSS publication</a></div>
     </div>
     <div class="timeline-item">
-      <div class="date">2024 – 2025</div>
+      <div class="date">2019 – 2025</div>
       <div class="details"><a href="https://romain-thomas-shef.github.io/dfitspy/build/html/index.html" target="_blank"><strong>dfitspy</strong></a> – dfits fitsort in python, <a href="https://joss.theoj.org/papers/10.21105/joss.01249" target="_blank">JOSS publication</a></div>
     </div>
     <div class="timeline-item">
