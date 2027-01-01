@@ -67,6 +67,14 @@ nav_order: 6
       font-weight: 600;
       font-size: 0.9rem;
     }
+    .contact-info a,
+    .details a,
+    .details a strong {
+      color: var(--global-theme-color);
+    }
+    .details a:hover {
+      text-decoration: underline;
+    }
     ul.simple-list {
       list-style-type: disc;
       margin: 5px 0 0 20px;
