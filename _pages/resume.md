@@ -343,11 +343,11 @@ nav_order: 6
     <h2>Other professional Activities</h2>
     <div class="timeline-item">
       <div class="date">2026 – present</div>
-      <div class="details"><a href="https://askully.org/" target="_blank"><strong>Askully</strong></a> – Collaboration platform for AI-assisted research results</div>
+      <div class="details"><a href="https://observaitory.org/" target="_blank"><strong>The observAItory</strong></a> – Daily statistics on what AI-assisted research platforms publish, from mathematics to astronomy</div>
     </div>
     <div class="timeline-item">
       <div class="date">2026 – present</div>
-      <div class="details"><a href="https://observaitory.org/" target="_blank"><strong>The observAItory</strong></a> – Daily statistics on what AI-assisted research platforms publish, from mathematics to astronomy</div>
+      <div class="details"><a href="https://askully.org/" target="_blank"><strong>Askully</strong></a> – Collaboration platform for AI-assisted research results</div>
     </div>
     <div class="timeline-item">
       <div class="date">2025 – present</div>
