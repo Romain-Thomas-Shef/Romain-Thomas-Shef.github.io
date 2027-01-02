@@ -3,7 +3,7 @@ layout: page
 title: SCUBA
 description: At the Paranal Observatory
 img: assets/img/project/scuba/logo_scuba.png
-importance: 2
+importance: 4
 category: work
 related_publications: true
 ---

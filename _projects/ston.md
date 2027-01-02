@@ -3,7 +3,7 @@ layout: page
 title: STON
 description: An archeology software
 img: assets/img/project/ston/logoSTON.png
-importance: 1
+importance: 3
 category: work
 related_publications: true
 ---

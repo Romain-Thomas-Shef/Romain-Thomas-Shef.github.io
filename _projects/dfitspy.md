@@ -3,7 +3,7 @@ layout: page
 title: dfitspy
 description: An astronomy utility software
 img: assets/img/project/dfitspy/logo25.png
-importance: 4
+importance: 6
 category: work
 related_publications: true
 ---

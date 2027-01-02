@@ -3,7 +3,7 @@ layout: page
 title: SPARTAN and SEDOBS
 description: Galaxy fitting tools
 img: assets/img/project/spartan/transparent.png
-importance: 3
+importance: 5
 category: work
 related_publications: true
 ---

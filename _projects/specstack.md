@@ -3,7 +3,7 @@ layout: page
 title: Specstack
 description: A galaxy spectrum stacking tool
 img: assets/img/project/specstack/animation.gif
-importance: 6
+importance: 8
 category: work
 related_publications: true
 ---
