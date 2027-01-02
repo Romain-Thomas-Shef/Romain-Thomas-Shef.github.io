@@ -3,7 +3,7 @@ layout: page
 title: Photon
 description: An interface to make paper ready plots
 img: assets/img/project/photon/photon1.png
-importance: 5
+importance: 7
 category: work
 related_publications: true
 ---
